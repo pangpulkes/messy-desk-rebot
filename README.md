@@ -6,12 +6,12 @@ Built in about a day at Revolute Thanksgivathon 2026 (Physical AI Hackathon, Fab
 
 ## Team
 
-| Name | GitHub | Role |
-|------|--------|------|
-| Pang | [@pangpulkes](https://github.com/pangpulkes) | |
-| Tati | [@tatiitataaa](https://github.com/tatiitataaa) | |
-| Branden | [@bmorioka](https://github.com/bmorioka) | |
-| Meg | [@ms-meggles](https://github.com/ms-meggles) | |
+| Name | GitHub |
+|------|--------|
+| Pang | [@pangpulkes](https://github.com/pangpulkes) |
+| Tati | [@tatiitataaa](https://github.com/tatiitataaa) |
+| Branden | [@bmorioka](https://github.com/bmorioka) |
+| Meg | [@ms-meggles](https://github.com/ms-meggles) |
 
 ## Demo
 
